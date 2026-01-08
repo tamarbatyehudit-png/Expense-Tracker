@@ -36,7 +36,7 @@ new Chart(document.getElementById('categoryChart'), {
 new Chart(document.getElementById('timeChart'), {
     type: 'bar',
     data: {
-        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+        labels: Object.keys(monthData),
         datasets: [{
             label: 'Monthly Spending',
             
