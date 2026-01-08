@@ -48,7 +48,8 @@ new Chart(document.getElementById('timeChart'), {
             borderColor: '#2c3e50',
             borderWidth: 1,
             borderRadius: 5, // This rounds the tops of the bars!
-            data: [1200, 1900, 1500, 2100, 1800, 2400, 1700, 2200, 2000, 2600, 2300, 2800] 
+            data: Object.values(monthData)
+            
         }]
     },
     options: {
@@ -80,7 +81,7 @@ document.getElementById('downloadPDF').onclick = () => {
     doc.text("My Expense Report", 10, 10);
     
     // Using the autoTable plugin we linked in the HTML
-    const rows = expenses.map(e => [e.date, e.category, e.description, e.amount + ' ₪']);
+    const rows = expenses.map(e => [e.date, e.category, e.description, e.amount + ' $']);
     doc.autoTable({
         head: [['Date', 'Category', 'Description', 'Amount']],
         body: rows,
