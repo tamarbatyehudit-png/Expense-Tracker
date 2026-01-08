@@ -1,0 +1,207 @@
+/* 1. GLOBAL STYLES & RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 2. NAVIGATION BAR */
+.main-nav {
+    background-color: #232b4f; 
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    background-color: #7d9775;
+}
+
+/* 3. MAIN CONTAINER - Sets the 'Altitude' for all pages */
+.main-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; 
+    min-height: 80vh;
+}
+
+/* 4. UNIVERSAL HEADER - Makes titles identical on every page */
+header, .page-header {
+    margin-top: 0;
+    margin-bottom: 40px;
+    text-align: center; 
+    padding-top: 20px;
+}
+
+header h1, .page-header h1 {
+    font-size: 2.5rem;
+    color: #2c3e50; 
+    margin-bottom: 10px;
+}
+
+header p, .page-header p {
+    font-size: 1rem;
+    color: #666; 
+}
+
+/* 5. CONTENT SECTIONS (Forms, Tables, About) */
+.about-section, .table-wrapper, .form-grid {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* 6. ABOUT PAGE SPECIFICS */
+.about-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: #2c3e50;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-left: 4px solid #5f5f62;
+    padding-left: 10px;
+    text-align: left;
+}
+
+.dev-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 2rem;
+    display: block;
+    border: 3px solid #17246d;
+    background-color: #eee; /* Placeholder color if no image */
+}
+
+.dev-photo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.about-content {
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 7. TABLES */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #2c3e50;
+}
+
+/* 8. FORMS & BUTTONS */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    cursor: pointer;
+    transition: all 0.5s ease;
+    border: none;
+    font-weight: bold;
+}
+
+.button-group, .export-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    justify-content: center;
+}
+
+/* Button Colors */
+#applyFiltersBtn, #downloadCSV, .btn-edit { 
+    background-color: #3b4a8b; 
+    color: white; 
+    padding: 12px; 
+}
+
+#clearFiltersBtn, #downloadPDF, .btn-delete { 
+    background-color: #820e0e; 
+    color: white; 
+    padding: 12px; 
+}
+
+/* Action Buttons padding fix */
+.btn-edit, .btn-delete {
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+/* 1. Define the 'Fade' Animation */
+@keyframes fadeInPage {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 2. Apply it to the Main Container */
+.main-container {
+    animation: fadeInPage 1s ease-out forwards;
+}
+

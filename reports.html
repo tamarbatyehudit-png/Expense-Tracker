@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Manager - Reports</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+    
+  </head>
+  <body>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="filters.html">Filters</a></li>
+        <li><a href="reports.html" class="active">Reports</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="main-container">
+      <div class="page-header">
+        <header>
+          <h1>Visual Reports</h1>
+          <p>Analyze your spending patterns.</p>
+        </header>
+      </div>
+
+      <section class="export-buttons">
+        <button id="downloadCSV">Download CSV</button>
+        <button id="downloadPDF">Download PDF Report</button>
+      </section>
+
+      <div class="form-grid">
+        <section>
+          <h3>Spending by Category</h3>
+          <canvas id="categoryChart"></canvas>
+        </section>
+        <section>
+          <h3>Spending by Month</h3>
+          <canvas id="timeChart"></canvas>
+        </section>
+      </div>
+    </div>
+
+    <script src="reports.js"></script>
+  </body>
+</html>
